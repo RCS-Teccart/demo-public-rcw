@@ -1,0 +1,1 @@
+{"scripts":{"dev":"nodemon src/server.js","start":"node src/server.js"},"dependencies":{"cors":"latest","dotenv":"latest","express":"latest","openai":"latest"},"devDependencies":{"nodemon":"latest"},"type":"module"}
